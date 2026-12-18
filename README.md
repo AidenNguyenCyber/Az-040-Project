@@ -2,9 +2,9 @@
 
 PowerShell administration exercises from Microsoft Software & Systems Academy (MSSA), covering Windows inventory, Active Directory administration, CIM queries, script modules, and advanced functions.
 
-**Scope:** This is a collection of separate learning exercises, not one integrated automation tool. The examples use the fictional **Adatum** domain (`adatum.com`) and machines such as `LON-DC1` and `LON-SVR1`.
+Each file is a separate classroom exercise. The examples use the fictional **Adatum** domain (`adatum.com`) and machines such as `LON-DC1` and `LON-SVR1`.
 
-## Advanced functions — Labs A–H
+## Advanced functions (Labs A–H)
 
 These labs progressively build a function called `Get-CorpOSInfo`. Each module is a **separate stage** of the same exercise; do not import them together expecting eight different commands.
 
@@ -19,7 +19,7 @@ These labs progressively build a function called `Get-CorpOSInfo`. Each module i
 | G | [Comment-based help](advanced-functions/Lab-G-Comment-Based-Help.psm1) | Document the function with PowerShell help examples. |
 | H | [WhatIf and Confirm](advanced-functions/Lab-H-WhatIf-Confirm.ps1) | Demonstrate `SupportsShouldProcess`, `ShouldProcess`, and `-WhatIf`. |
 
-**Example — explore Lab F:**
+**Try Lab F:**
 
 ```powershell
 Import-Module ./advanced-functions/Lab-F-Custom-Objects.psm1 -Force
@@ -41,7 +41,7 @@ Remote CIM access and the lab hosts must be available for these examples to retu
 | [AD Users and CIM Exercises](administration-exercises/AD-Users-And-CIM-Exercises.ps1) | Classroom snippets for creating AD users from a CSV and querying disk information with CIM. |
 | [Mixed AD Practice](administration-exercises/Mixed-AD-Practice.ps1) | Exploratory loops, file listings, OU operations, AD account changes, and CSV exercises. |
 
-## Requirements and safe use
+## Before running the exercises
 
 - Windows PowerShell / PowerShell with the required **CIM** commands, and access to a Windows lab environment for remote queries.
 - AD exercises require the **ActiveDirectory** PowerShell module and appropriate permissions.
@@ -58,4 +58,4 @@ Remote CIM access and the lab hosts must be available for these examples to retu
 
 ### Status
 
-These are training examples preserved to show the progression from individual commands to reusable PowerShell functions. The repository organization and source were reviewed, but the scripts have **not been executed or validated here** against the Adatum lab. A malformed help-comment terminator in Lab G was corrected during this cleanup; other exercises were preserved without changes to their logic.
+The files show how the exercises progressed from individual commands to reusable functions. The full set has not been rerun against the Adatum lab. Some administration files still contain unfinished or conflicting examples, so work through them one task at a time in a lab environment.

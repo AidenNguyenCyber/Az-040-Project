@@ -92,7 +92,7 @@ foreach ($pc in $computers) {
 
 write-Output "Total responding computers: $count"
 
-#Challenge 09 Extort a computer account report
+#Challenge 09 Export a computer account report
 $computers = @('LON-CL1', 'LON-DC1', 'LON-SVR1');
 
 $report = @(foreach ($computer in $computers) {
